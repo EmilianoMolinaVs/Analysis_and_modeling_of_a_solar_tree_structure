@@ -1,0 +1,10 @@
+1012.28 Posicion_Sol = [8, 8, 20] Muestreo = 0.5
+1265.17 Posicion_Sol = [0, 0, 20] Muestreo = 0.2
+
+--------- Datos finales
+Angulo	Potencia  Posición Sol		    Muestreo 	Eficiencia 
+30	433.72    [10*np.sqrt(3), 0, 10]    0.2      	12%
+45	722.44				    0.2         12%
+60	996.96    [10, 0, 10*np.sqrt(3)]    0.1      	12%
+60	994.41				    0.2
+90	1265.24   [0, 0, 20]		    0.2         12%
